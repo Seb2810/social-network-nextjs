@@ -1,0 +1,12 @@
+node_modules
+.next
+coverage
+dist
+build
+package-lock.json
+package.json
+secret.key
+lib
+tailwind.config
+server
+public
