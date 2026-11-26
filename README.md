@@ -1,31 +1,31 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 .env
-# Copy from .env.local on the Vercel dashboard
-# https://nextjs.org/learn/dashboard-app/setting-up-your-database#create-a-postgres-database
-POSTGRES_URL=postgres://user:password@localhost:5432/dbname
-POSTGRES_PRISMA_URL=
-POSTGRES_URL_NON_POOLING=
-POSTGRES_USER=postgres
-POSTGRES_HOST=localhost
-POSTGRES_PASSWORD=password
-POSTGRES_DATABASE=dnname
+# Copy from .env.local on the Vercel dashboard<br>
+# https://nextjs.org/learn/dashboard-app/setting-up-your-database#create-a-postgres-database<br>
+POSTGRES_URL=postgres://user:password@localhost:5432/dbname<br>
+POSTGRES_PRISMA_URL=<br>
+POSTGRES_URL_NON_POOLING=<br>
+POSTGRES_USER=postgres<br>
+POSTGRES_HOST=localhost<br>
+POSTGRES_PASSWORD=password<br>
+POSTGRES_DATABASE=dnname<br>
 
 
 
-# This was inserted by `prisma init`:
-# Environment variables declared in this file are automatically made available to Prisma.
-# See the documentation for more detail: https://pris.ly/d/prisma-schema#accessing-environment-variables-from-the-schema
+# This was inserted by `prisma init`:<br>
+# Environment variables declared in this file are automatically made available to Prisma.<br>
+# See the documentation for more detail: https://pris.ly/d/prisma-schema#accessing-environment-variables-from-the-schema<br>
 
-# Prisma supports the native connection string format for PostgreSQL, MySQL, SQLite, SQL Server, MongoDB and CockroachDB.
-# See the documentation for all the connection string options: https://pris.ly/d/connection-strings
+# Prisma supports the native connection string format for PostgreSQL, MySQL, SQLite, SQL Server, MongoDB and CockroachDB.<br>
+# See the documentation for all the connection string options: https://pris.ly/d/connection-strings<br>
 
-DATABASE_URL="postgres://user:password@localhost:port/dbname"
-NEXTAUTH_SECRET ="your_secret_key"
-SESSION_SECRET="your_secret_key_session"
-# AUTH_URL='http://localhost:3000/auth'
+DATABASE_URL="postgres://user:password@localhost:port/dbname"<br>
+NEXTAUTH_SECRET ="your_secret_key"<br>
+SESSION_SECRET="your_secret_key_session"<br>
+# AUTH_URL='http://localhost:3000/auth'<br>
 
-GOOGLE_CLIENT_ID="your_key.apps.googleusercontent.com"
-GOOGLE_CLIENT_SECRET="google_sercet_key"
+GOOGLE_CLIENT_ID="your_key.apps.googleusercontent.com"<br>
+GOOGLE_CLIENT_SECRET="google_sercet_key"<br>
 
 #Comme TinyMCE est utilisé côté client, la variable doit obligatoirement commencer par NEXT_PUBLIC_ pour être accessible dans le code client.
 NEXT_PUBLIC_TINYMCE_API_KEY="tinyMce_key"
