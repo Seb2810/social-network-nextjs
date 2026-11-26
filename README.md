@@ -27,20 +27,20 @@ SESSION_SECRET="your_secret_key_session"<br>
 GOOGLE_CLIENT_ID="your_key.apps.googleusercontent.com"<br>
 GOOGLE_CLIENT_SECRET="google_sercet_key"<br>
 
-#Comme TinyMCE est utilisé côté client, la variable doit obligatoirement commencer par NEXT_PUBLIC_ pour être accessible dans le code client.
-NEXT_PUBLIC_TINYMCE_API_KEY="tinyMce_key"
-NEXT_PUBLIC_SITE_URL="http://localhost:3000"
-NEXT_PUBLIC_APP_URL="http://localhost:3000"
+#Comme TinyMCE est utilisé côté client, la variable doit obligatoirement commencer par NEXT_PUBLIC_ pour être accessible dans le code client.<br>
+NEXT_PUBLIC_TINYMCE_API_KEY="tinyMce_key"<br>
+NEXT_PUBLIC_SITE_URL="http://localhost:3000"<br>
+NEXT_PUBLIC_APP_URL="http://localhost:3000"<br>
+<br>
 
+UPSTASH_REDIS_REST_URL="https://powerful-bug-number.upstash.io"<br>
+UPSTASH_REDIS_REST_TOKEN="redis_key"<br>
 
-UPSTASH_REDIS_REST_URL="https://powerful-bug-number.upstash.io"
-UPSTASH_REDIS_REST_TOKEN="redis_key"
+RESEND_TOKEN="resend_key"<br><br>
 
-RESEND_TOKEN="resend_key"
+## Getting Started<br>
 
-## Getting Started
-
-First, run the development server:
+First, run the development server:<br>
 
 ```bash
 npm run dev
